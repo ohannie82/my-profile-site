@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRAD - Finance Manager & Coding Enthusiast</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+<body class="text-gray-900" style="background: linear-gradient(135deg, #e0f7ff 0%, #b3e5f5 25%, #80deea 50%, #ffd4b4 75%, #fff0e6 100%); min-height: 100vh;">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-sm border-b border-cyan-300/30 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#home" class="text-2xl font-bold bg-gradient-to-r from-cyan-500 to-teal-600 bg-clip-text text-transparent">BRAD</a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex gap-8">
+                <a href="#about" class="text-gray-700 hover:text-cyan-600 transition">About</a>
+                <a href="#tech" class="text-gray-700 hover:text-cyan-600 transition">Tech Stack</a>
+                <a href="#projects" class="text-gray-700 hover:text-cyan-600 transition">Projects</a>
+                <a href="#contact" class="text-gray-700 hover:text-cyan-600 transition">Contact</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden flex flex-col gap-1 cursor-pointer" id="menuBtn">
+                <span class="w-6 h-0.5 bg-cyan-600 transition-all"></span>
+                <span class="w-6 h-0.5 bg-cyan-600 transition-all"></span>
+                <span class="w-6 h-0.5 bg-cyan-600 transition-all"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden border-t border-cyan-300/30 bg-white/60 backdrop-blur-sm">
+            <div class="flex flex-col gap-4 px-6 py-4">
+                <a href="#about" class="text-gray-700 hover:text-cyan-600 transition">About</a>
+                <a href="#tech" class="text-gray-700 hover:text-cyan-600 transition">Tech Stack</a>
+                <a href="#projects" class="text-gray-700 hover:text-cyan-600 transition">Projects</a>
+                <a href="#contact" class="text-gray-700 hover:text-cyan-600 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 relative overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none"></div>
+        <div class="absolute top-20 left-10 w-72 h-72 bg-cyan-300/15 rounded-full blur-3xl opacity-20"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-orange-200/15 rounded-full blur-3xl opacity-20"></div>
+
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <h1 class="text-6xl md:text-7xl font-bold mb-6 leading-tight">
+                <span class="bg-gradient-to-r from-cyan-400 via-blue-400 to-cyan-400 bg-clip-text text-transparent">BRAD</span>
+            </h1>
+
+            <div class="mb-8 space-y-3">
+                <p class="text-2xl md:text-3xl font-semibold text-gray-700">재무관리 책임자</p>
+                <p class="text-lg text-cyan-600 font-medium">Finance Professional | Coding Enthusiast</p>
+            </div>
+
+            <p class="text-gray-700 text-lg max-w-2xl mx-auto mb-12 leading-relaxed">
+                17년차 직장인으로 재무 회계 전반을 리딩하며,<br>
+                코딩을 통해 업무 효율화를 혁신하고 있습니다.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#about" class="px-8 py-3 bg-cyan-500/30 border border-cyan-500 text-cyan-700 rounded-lg hover:bg-cyan-500/50 transition font-medium">
+                    Get to Know Me
+                </a>
+                <a href="#contact" class="px-8 py-3 bg-orange-400/30 border border-orange-500 text-orange-700 rounded-lg hover:bg-orange-400/50 transition font-medium">
+                    Let's Connect
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="min-h-screen flex items-center py-20">
+        <div class="max-w-4xl mx-auto px-6 w-full">
+            <h2 class="text-5xl font-bold mb-12 bg-gradient-to-r from-cyan-600 to-teal-600 bg-clip-text text-transparent">About Me</h2>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <p class="text-gray-800 text-lg leading-relaxed">
+                        저는 17년간 기업의 재무 회계 업무를 주도해온 전문가입니다.
+                        현재 Account 파트를 리딩하며 내부 회계 시스템과 결산 프로세스 전반을 관리하고 있습니다.
+                    </p>
+
+                    <p class="text-gray-800 text-lg leading-relaxed">
+                        최근 몇 년간 코딩(특히 Claude Code)에 깊은 관심을 가지기 시작했으며,
+                        이를 활용하여 복잡한 재무 업무의 자동화와 효율화를 기획 중입니다.
+                    </p>
+
+                    <p class="text-gray-800 text-lg leading-relaxed">
+                        기술과 금융의 교집합에서 새로운 가치를 창출하는 것이 저의 비전입니다.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-cyan-200/40 border border-cyan-400/50 rounded-lg p-6 hover:bg-cyan-200/60 transition">
+                        <p class="text-3xl font-bold text-cyan-700">17+</p>
+                        <p class="text-gray-700 mt-2">Years Experience</p>
+                    </div>
+                    <div class="bg-blue-200/40 border border-blue-400/50 rounded-lg p-6 hover:bg-blue-200/60 transition">
+                        <p class="text-3xl font-bold text-blue-700">4</p>
+                        <p class="text-gray-700 mt-2">Key Projects</p>
+                    </div>
+                    <div class="bg-purple-200/40 border border-purple-400/50 rounded-lg p-6 hover:bg-purple-200/60 transition">
+                        <p class="text-3xl font-bold text-purple-700">Finance</p>
+                        <p class="text-gray-700 mt-2">Expertise</p>
+                    </div>
+                    <div class="bg-amber-200/40 border border-amber-400/50 rounded-lg p-6 hover:bg-amber-200/60 transition">
+                        <p class="text-3xl font-bold text-amber-700">Code</p>
+                        <p class="text-gray-700 mt-2">Innovation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech" class="min-h-screen flex items-center py-20 relative">
+        <div class="absolute inset-0 pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-6 w-full relative z-10">
+            <h2 class="text-5xl font-bold mb-12 bg-gradient-to-r from-cyan-600 to-teal-600 bg-clip-text text-transparent">Tech Stack</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="group">
+                    <div class="bg-gradient-to-br from-cyan-200/40 to-blue-200/40 border border-cyan-400/50 rounded-lg p-8 hover:border-cyan-500/80 transition-all duration-300 h-full">
+                        <div class="text-5xl mb-4">🚀</div>
+                        <h3 class="text-2xl font-bold mb-3 text-cyan-700">Claude Code</h3>
+                        <p class="text-gray-800 leading-relaxed">
+                            AI-powered coding assistant for streamlining financial workflows and process automation.
+                            My primary tool for innovative finance solutions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="group">
+                    <div class="bg-gradient-to-br from-blue-200/40 to-purple-200/40 border border-blue-400/50 rounded-lg p-8 hover:border-blue-500/80 transition-all duration-300 h-full">
+                        <div class="text-5xl mb-4">📊</div>
+                        <h3 class="text-2xl font-bold mb-3 text-blue-700">Financial Systems</h3>
+                        <p class="text-gray-800 leading-relaxed">
+                            Deep expertise in accounting systems, ERP platforms, and financial data management.
+                            Building automation solutions with coding.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="min-h-screen flex items-center py-20">
+        <div class="max-w-6xl mx-auto px-6 w-full">
+            <h2 class="text-5xl font-bold mb-12 bg-gradient-to-r from-cyan-600 to-teal-600 bg-clip-text text-transparent">Projects & Expertise</h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="group bg-cyan-100/40 border border-cyan-400/50 rounded-lg p-8 hover:border-cyan-500/80 hover:bg-cyan-100/60 transition-all duration-300">
+                    <div class="text-4xl mb-4">📋</div>
+                    <h3 class="text-2xl font-bold mb-3 text-cyan-700">K-IFRS 회계감사</h3>
+                    <p class="text-gray-800 leading-relaxed mb-4">
+                        국제회계기준(IFRS) 준용 회계감사 및 컴플라이언스.
+                        정확한 재무보고 및 규제 준수를 위한 포괄적인 감사 프로세스 관리.
+                    </p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="text-xs px-3 py-1 bg-cyan-300/60 text-cyan-800 rounded-full">Audit</span>
+                        <span class="text-xs px-3 py-1 bg-blue-300/60 text-blue-800 rounded-full">Compliance</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group bg-blue-100/40 border border-blue-400/50 rounded-lg p-8 hover:border-blue-500/80 hover:bg-blue-100/60 transition-all duration-300">
+                    <div class="text-4xl mb-4">🔍</div>
+                    <h3 class="text-2xl font-bold mb-3 text-blue-700">내부회계</h3>
+                    <p class="text-gray-800 leading-relaxed mb-4">
+                        조직 전반의 내부 회계 시스템 구축 및 운영.
+                        정확한 비용 추적과 재무 통제를 통한 투명한 경영 실현.
+                    </p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="text-xs px-3 py-1 bg-blue-300/60 text-blue-800 rounded-full">Internal Control</span>
+                        <span class="text-xs px-3 py-1 bg-purple-300/60 text-purple-800 rounded-full">Finance</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="group bg-purple-100/40 border border-purple-400/50 rounded-lg p-8 hover:border-purple-500/80 hover:bg-purple-100/60 transition-all duration-300">
+                    <div class="text-4xl mb-4">⚙️</div>
+                    <h3 class="text-2xl font-bold mb-3 text-purple-700">결산프로세스 구축</h3>
+                    <p class="text-gray-800 leading-relaxed mb-4">
+                        효율적인 월별/연간 결산 프로세스 자동화 및 최적화.
+                        폐쇄 기간 단축 및 보고 품질 향상을 위한 시스템 개선.
+                    </p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="text-xs px-3 py-1 bg-purple-300/60 text-purple-800 rounded-full">Process</span>
+                        <span class="text-xs px-3 py-1 bg-amber-300/60 text-amber-800 rounded-full">Automation</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="group bg-amber-100/40 border border-amber-400/50 rounded-lg p-8 hover:border-amber-500/80 hover:bg-amber-100/60 transition-all duration-300">
+                    <div class="text-4xl mb-4">📑</div>
+                    <h3 class="text-2xl font-bold mb-3 text-amber-700">세무조사</h3>
+                    <p class="text-gray-800 leading-relaxed mb-4">
+                        세무당국의 조사 대응 및 세무 리스크 관리.
+                        세무 컴플라이언스 및 기업 이익 보호를 위한 전략적 대응.
+                    </p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="text-xs px-3 py-1 bg-amber-300/60 text-amber-800 rounded-full">Tax</span>
+                        <span class="text-xs px-3 py-1 bg-red-300/60 text-red-800 rounded-full">Risk Management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="min-h-screen flex items-center py-20 relative">
+        <div class="absolute inset-0 pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-6 w-full text-center relative z-10">
+            <h2 class="text-5xl font-bold mb-6 bg-gradient-to-r from-cyan-600 to-teal-600 bg-clip-text text-transparent">Let's Connect</h2>
+
+            <p class="text-gray-800 text-lg mb-12 max-w-2xl mx-auto">
+                새로운 기회와 협업에 항상 열려있습니다.<br>
+                함께 성장하고 혁신할 수 있는 프로젝트에 관심이 있으시다면 연락 주세요.
+            </p>
+
+            <div class="space-y-6 max-w-md mx-auto">
+                <div class="flex items-center justify-center gap-4 group">
+                    <div class="w-12 h-12 bg-cyan-200/50 border border-cyan-400/60 rounded-lg flex items-center justify-center group-hover:bg-cyan-200/70 transition">
+                        <span class="text-2xl">✉️</span>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-gray-700 text-sm">Email</p>
+                        <a href="mailto:ohannie@naver.com" class="text-cyan-700 font-semibold hover:text-cyan-600 transition">
+                            ohannie@naver.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-center gap-4 group">
+                    <div class="w-12 h-12 bg-orange-200/50 border border-orange-400/60 rounded-lg flex items-center justify-center group-hover:bg-orange-200/70 transition">
+                        <span class="text-2xl">📋</span>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-gray-700 text-sm">Copy Email</p>
+                        <button id="copyBtn" class="text-orange-700 font-semibold hover:text-orange-600 transition text-left">
+                            Click to copy
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-cyan-400/30 bg-white/40 backdrop-blur-sm py-8">
+        <div class="max-w-6xl mx-auto px-6 text-center text-gray-700">
+            <p>&copy; 2024 BRAD. Crafted with <span class="text-cyan-600">💙</span> and Code.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-4 right-4 bg-cyan-300/60 border border-cyan-500 text-cyan-900 px-6 py-3 rounded-lg opacity-0 transition-opacity duration-300 pointer-events-none font-semibold">
+        Email copied to clipboard!
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
